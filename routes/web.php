@@ -84,3 +84,4 @@ Route::get('/ui-progressbar', 'App\Http\Controllers\ChrevadminController@ui_prog
 Route::get('/ui-tab', 'App\Http\Controllers\ChrevadminController@ui_tab');
 Route::get('/ui-typography', 'App\Http\Controllers\ChrevadminController@ui_typography');
 Route::get('/widget-basic', 'App\Http\Controllers\ChrevadminController@widget_basic');
+Route::get('/barbie-world', 'App\Http\Controllers\ChrevadminController@barbie_world');

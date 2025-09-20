@@ -823,4 +823,15 @@ class ChrevadminController extends Controller
 
         return view('widget.widget_basic', compact('page_title', 'page_description','action'));
     }
+
+    // Barbie World
+    public function barbie_world()
+    {
+        $page_title = 'Barbie World';
+        $page_description = 'Welcome to the Barbie World!';
+
+        $action = __FUNCTION__;
+
+        return view('barbie.world', compact('page_title', 'page_description','action'));
+    }
 }

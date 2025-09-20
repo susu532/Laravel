@@ -39,6 +39,7 @@
 									<li><a href="{!! url('/ecom-customers'); !!}">Customers</a></li>
                                 </ul>
                             </li>
+                            <li><a href="{!! url('/barbie-world'); !!}">Barbie World</a></li>
                         </ul>
                     </li>
                     <li><a class="has-arrow ai-icon" href="javascript:void()" aria-expanded="false">
